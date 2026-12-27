@@ -1,0 +1,10 @@
+{
+  "id": "chamber-air-clean",
+  "name": "Chamber air clean",
+  "version": "0.1.0",
+  "description": "After a print that used the chamber heater, runs the inner carbon fan gently for 30 minutes. Can also blow the air out once the chamber has cooled. Creator 5 Pro only.",
+  "homepage": "https://github.com/ni4223/opencreator-plugin-air-clean",
+  "requires": { "models": ["Creator5Pro"] },
+  "klippy_extras": ["klippy/oc_air_clean.py"],
+  "klipper_config": "config/air-clean.cfg"
+}
